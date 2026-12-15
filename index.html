@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Dynamic Product Dashboard</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <header>
+    <h1>Dynamic Product Dashboard</h1>
+    <p>Explore and search products</p>
+  </header>
+
+  <main>
+    <section class="controls">
+      <input type="search" id="searchInput" placeholder="Search products...">
+
+      <div id="categoryButtons">
+        <button data-category="all">All</button>
+        <button data-category="electronics">Electronics</button>
+        <button data-category="jewelery">Jewelry</button>
+        <button data-category="men's clothing">Men's Clothing</button>
+        <button data-category="women's clothing">Women's Clothing</button>
+      </div>
+
+      <label for="sortSelect">Sort by:</label>
+      <select id="sortSelect">
+        <option value="default">Default</option>
+        <option value="low-high">Price: Low to High</option>
+        <option value="high-low">Price: High to Low</option>
+      </select>
+
+      <p>Cart Items: <span id="cartCount">0</span></p>
+    </section>
+
+    <p id="errorBanner" class="error" hidden></p>
+    <section id="loading" class="loading">Loading products...</section>
+    <section id="productGrid" class="product-grid"></section>
+  </main>
+
+  <script type="module" src="app.js"></script>
+</body>
+</html>
